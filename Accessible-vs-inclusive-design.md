@@ -35,7 +35,7 @@ Instead of imagining oneself in someone else's situation (perspective-taking), i
 
 ![A website offering different interface options for various user needs, showcasing a customizable interface with options for different visual and inter](https://adeeai.s3.ap-southeast-2.amazonaws.com/web-accessibility-plugin-adee/wiki/5+A+website+offering+different+interface+options+for+various+user+needs%2C+showcasing+a+customizable+interface+with+options+for+different+visual+and+inter.png)
 
-Final Message
+## Final Message
 
 While it's impossible to design individually for everyone, each step towards inclusivity helps reach more people, benefiting communities and businesses.
 
