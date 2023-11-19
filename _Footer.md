@@ -1,1 +1,1 @@
-All right reserved - Adee.ai
+By Adee
