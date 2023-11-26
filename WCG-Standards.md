@@ -1,20 +1,4 @@
-This app works best with JavaScript enabled.
 
-⌛ Limited-time Offer **on plans for multiple sites!** book a meeting today to secure your custom quote. 🤝
-
-[](/)
-
-[
-
-](/)
-
-[](/)
-
-[](/)[Sign in](https://manage.userway.org/?null)
-
-Request a Demo
-
-[Start Free Trial](/get/)
 
 *   [All WCAG 2.1 A and AA Success Criteria?](/university/all/ "All WCAG 2.1 A and AA Success Criteria?")
 *   [Perceivable](/university/all/ "Perceivable")
