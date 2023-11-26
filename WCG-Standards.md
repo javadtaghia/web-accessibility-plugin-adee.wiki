@@ -1,4 +1,7 @@
 
+Source: 
+https://userway.org/university/#wcag-2-1-architecture 
+
 
 *   All WCAG 2.1 A and AA Success Criteria?
 *  Perceivable
