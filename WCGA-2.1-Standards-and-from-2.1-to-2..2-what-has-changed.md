@@ -1291,7 +1291,7 @@ You can use the following techniques:
 *   On a page with ARIA live regions - if regions are hidden or not needed - always make sure to switch their active and inactive states accordingly.
 
 
-### Changes from WCAG 2.1 to 2.2
+# Changes from WCAG 2.1 to 2.2
 
 1. **2.4.11 Focus Not Obscured (Minimum) (AA)**
    - *What to do:* Ensure when an item gets keyboard focus, it is at least partially visible.
