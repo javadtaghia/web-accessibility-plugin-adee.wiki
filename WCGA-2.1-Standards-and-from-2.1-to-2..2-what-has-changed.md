@@ -1289,3 +1289,44 @@ You can use the following techniques:
 *   Status messages are not to be shown in a way that the AT understands or receive focus.
 *   Using `role="alert"` or `aria-live="assertive"` on content which is not important.
 *   On a page with ARIA live regions - if regions are hidden or not needed - always make sure to switch their active and inactive states accordingly.
+
+
+### Changes from WCAG 2.1 to 2.2
+
+1. **2.4.11 Focus Not Obscured (Minimum) (AA)**
+   - *What to do:* Ensure when an item gets keyboard focus, it is at least partially visible.
+   - *Why it’s important:* Helps people who can't use a mouse and rely on keyboard navigation.
+
+2. **2.4.12 Focus Not Obscured (Enhanced) (AAA)**
+   - *What to do:* Ensure when an item gets keyboard focus, it is fully visible.
+   - *Why it’s important:* Assists people relying on keyboard navigation.
+
+3. **2.4.13 Focus Appearance (AAA)**
+   - *What to do:* Use a focus indicator of sufficient size and contrast.
+   - *Why it’s important:* Aids those who struggle to see small changes in visual appearance, including older individuals.
+
+4. **2.5.7 Dragging Movements (AA)**
+   - *What to do:* Provide a simple pointer alternative for actions that involve dragging.
+   - *Why it’s important:* Accommodates individuals who cannot use a mouse to drag items.
+
+5. **2.5.8 Target Size (Minimum) (AA)**
+   - *What to do:* Ensure targets meet a minimum size or have sufficient spacing.
+   - *Why it’s important:* Helps people with physical impairments who struggle with small, closely spaced buttons.
+
+6. **3.2.6 Consistent Help (A)**
+   - *What to do:* Place help consistently across multiple pages.
+   - *Why it’s important:* Makes it easier for those needing help to find it in a consistent location.
+
+7. **3.3.7 Redundant Entry (A)**
+   - *What to do:* Avoid asking for the same information twice in the same session.
+   - *Why it’s important:* Assists people with cognitive disabilities who have difficulty remembering previously entered information.
+
+8. **3.3.8 Accessible Authentication (Minimum) (AA)**
+   - *What to do:* Don't require solving puzzles, recalling, or transcribing for authentication.
+   - *Why it’s important:* Addresses the difficulties faced by individuals with cognitive disabilities in such tasks.
+
+9. **3.3.9 Accessible Authentication (Enhanced) (AAA)**
+   - *What to do:* Avoid requiring recognition of objects or user-supplied images/media for login.
+   - *Why it’s important:* Important for people with cognitive disabilities who struggle with such puzzles.
+
+- *Note:* WCAG 2.2 obsoletes and removes the 4.1.1 Parsing criterion from WCAG 2.1, with other criteria from 2.0 and 2.1 remaining essentially the same.
